@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Conta Estoque",
+  "short_name": "Estoque",
+  "description": "Contagem pessoal de estoque por produto e relatório para WhatsApp.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f7f9f5",
+  "theme_color": "#f7f9f5",
+  "icons": [
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
