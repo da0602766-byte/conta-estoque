@@ -18,3 +18,8 @@ O aplicativo fica disponível offline após o primeiro acesso completo. O armaze
 - Conte item por item. Use o teclado numérico ou os botões + e −. Para itens zerados, use Sem estoque.
 - Pause e retome a contagem. Edite, pule ou remova itens na lista da contagem. Ao editar o catálogo, contagens anteriores são preservadas.
 - Confira, finalize, copie ou abra a mensagem no WhatsApp. O envio é sempre realizado por você.
+
+## Importação de listas e anulação
+
+- Use **Importar lista de produtos** na tela inicial ou no catálogo. Cole o texto de uma lista, confira as categorias e medidas sugeridas, configure os itens e salve. Também é possível importar durante uma contagem. As quantidades da lista são usadas somente como pistas de medidas, nunca como estoque confirmado.
+- Quando não tiver certeza de que um produto existe, toque em **Anular / Não tenho certeza**. O relatório indicará que o produto foi anulado e não confirmado. Você pode reabrir esse produto antes de finalizar e informar a quantidade real.
