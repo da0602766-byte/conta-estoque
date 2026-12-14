@@ -25,3 +25,10 @@ O aplicativo fica disponível offline após o primeiro acesso completo. O armaze
 - Quando não tiver certeza de que um produto existe, toque em **Anular / Não tenho certeza**. O relatório indicará que o produto foi anulado e não confirmado. Você pode reabrir esse produto antes de finalizar e informar a quantidade real.
 
 - Listas do WhatsApp podem incluir uma data e título no início, seções em negrito com ou sem dois-pontos e produtos com dois-pontos ao final. Cada seção tem sua própria contagem no relatório. Repetições são eliminadas somente dentro da mesma categoria; o mesmo nome em categorias distintas permanece separado. A ordem original das seções é preservada.
+
+## Contagem rápida e embalagens abertas
+
+- Na contagem, selecione o intervalo dos botões + e −: 1, 2, 4 ou 6 por toque. Em **Outro**, escolha um intervalo personalizado. A preferência é salva no navegador e pode ser alterada a qualquer momento.
+- Os atalhos +5, +10, +15, +20 e +25 somam exatamente esse valor ao campo correspondente, mesmo se o intervalo estiver configurado de outro modo.
+- Use **Abertos (Ab)** para registrar embalagens abertas separadamente das quantidades fechadas. Adicione frações pelos botões ou escreva, por exemplo, `1Ab, ½ Ab, ⅓Ab`. Frações repetidas mantêm o número de embalagens; duas metades aparecem como 2 × ½ Ab. Itens com somente embalagens abertas podem ser confirmados normalmente.
+- Os relatórios permanecem compatíveis com as contagens salvas anteriormente. A importação de texto reconhece as anotações Ab como quantidades, sem incorporá-las ao estoque de uma nova contagem automaticamente.
