@@ -28,7 +28,13 @@ O aplicativo fica disponível offline após o primeiro acesso completo. O armaze
 
 ## Contagem rápida e embalagens abertas
 
-- Na contagem, selecione o intervalo dos botões + e −: 1, 2, 4 ou 6 por toque. Em **Outro**, escolha um intervalo personalizado. A preferência é salva no navegador e pode ser alterada a qualquer momento.
-- Os atalhos +5, +10, +15, +20 e +25 somam exatamente esse valor ao campo correspondente, mesmo se o intervalo estiver configurado de outro modo.
+- Em **Produtos por tela**, escolha 1×1, 2×2, 3×3, 4×4, 5×5 ou 6×6 para mostrar de um a seis produtos independentes por etapa. A preferência é salva no navegador e pode ser alterada a qualquer momento. Os botões + e − voltam a somar/retirar uma unidade.
+- Os atalhos +5, +10, +15, +20 e +25 somam exatamente esse valor ao campo correspondente, em qualquer modo de quantidade de produtos por tela.
 - Use **Abertos (Ab)** para registrar embalagens abertas separadamente das quantidades fechadas. Adicione frações pelos botões ou escreva, por exemplo, `1Ab, ½ Ab, ⅓Ab`. Frações repetidas mantêm o número de embalagens; duas metades aparecem como 2 × ½ Ab. Itens com somente embalagens abertas podem ser confirmados normalmente.
 - Os relatórios permanecem compatíveis com as contagens salvas anteriormente. A importação de texto reconhece as anotações Ab como quantidades, sem incorporá-las ao estoque de uma nova contagem automaticamente.
+
+## Organizar a sequência
+
+- Nos produtos salvos e na revisão de uma importação, segure a alça de seis pontos e arraste um produto para cima ou para baixo dentro da sua categoria. A categoria é preservada.
+- Em **Lista da contagem**, arraste produtos para qualquer posição, inclusive entre áreas, preservando todas as suas quantidades, status e categorias. A sequência é salva na contagem. Também é possível tocar na alça e escolher Mover para cima ou Mover para baixo.
+- Ao avançar uma etapa com vários produtos, confira as quantidades de cada um ou indique sem estoque, anulado ou pulado individualmente.
