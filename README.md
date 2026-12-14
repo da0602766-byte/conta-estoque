@@ -23,3 +23,5 @@ O aplicativo fica disponível offline após o primeiro acesso completo. O armaze
 
 - Use **Importar lista de produtos** na tela inicial ou no catálogo. Cole o texto de uma lista, confira as categorias e medidas sugeridas, configure os itens e salve. Também é possível importar durante uma contagem. As quantidades da lista são usadas somente como pistas de medidas, nunca como estoque confirmado.
 - Quando não tiver certeza de que um produto existe, toque em **Anular / Não tenho certeza**. O relatório indicará que o produto foi anulado e não confirmado. Você pode reabrir esse produto antes de finalizar e informar a quantidade real.
+
+- Listas do WhatsApp podem incluir uma data e título no início, seções em negrito com ou sem dois-pontos e produtos com dois-pontos ao final. Cada seção tem sua própria contagem no relatório. Repetições são eliminadas somente dentro da mesma categoria; o mesmo nome em categorias distintas permanece separado. A ordem original das seções é preservada.
